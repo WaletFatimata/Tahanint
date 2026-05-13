@@ -1,0 +1,2190 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ═══ SEO META ═══ -->
+  <title>Association TAHANINT — Bienveillance, Développement & Paix | Goundam, Mali</title>
+  <meta name="description" content="Association TAHANINT : développement communautaire, éducation, santé, environnement, autonomisation des femmes et des jeunes à Goundam, Région de Tombouctou, Mali. Tahanint signifie bienveillance en Tamasheq.">
+  <meta name="keywords" content="TAHANINT, association Mali, Goundam, Tombouctou, développement communautaire, ONG Mali, autonomisation femmes, agriculture durable, cohésion sociale, Fatimata Wallet Mohamed Ali">
+  <meta name="author" content="Association TAHANINT">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F2340">
+  <link rel="canonical" href="https://tahanint.org/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tahanint.org/">
+  <meta property="og:title" content="Association TAHANINT — Bienveillance & Développement au Mali">
+  <meta property="og:description" content="Depuis Goundam, l'association TAHANINT œuvre pour le développement communautaire, l'éducation, la santé et la paix dans la région de Tombouctou.">
+  <meta property="og:locale" content="fr_ML">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Association TAHANINT — Mali">
+  <meta name="twitter:description" content="Bienveillance, développement et paix depuis Goundam, Tombouctou.">
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": "Association TAHANINT",
+    "alternateName": "Tahanint",
+    "description": "Association de développement communautaire basée à Goundam, Région de Tombouctou, Mali. Missions : éducation, santé, environnement, autonomisation des femmes et des jeunes, paix et cohésion sociale, agriculture durable.",
+    "url": "https://tahanint.org",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Haribanda",
+      "addressLocality": "Goundam",
+      "addressRegion": "Tombouctou",
+      "addressCountry": "ML"
+    },
+    "areaServed": "Mali",
+    "foundingDate": "2024",
+    "founder": {
+      "@type": "Person",
+      "name": "Fatimata Wallet Mohamed Ali"
+    }
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&family=DM+Sans:wght@200;300;400;500&display=swap" rel="stylesheet">
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <style>
+    /* ═══════════════════════════════════
+       ROOT VARIABLES
+    ═══════════════════════════════════ */
+    :root {
+      --bleu-nuit:   #0F2340;
+      --bleu-deep:   #1B3F6B;
+      --bleu-ciel:   #2A6FAB;
+      --bleu-pale:   #C8DFF0;
+      --ocre:        #D4843A;
+      --ocre-clair:  #EDB96A;
+      --vert:        #2E7D4F;
+      --vert-clair:  #6DBF82;
+      --blanc:       #F8F6F2;
+      --gris:        #E4E0D8;
+      --texte:       #2a3545;
+      --nav-h:       72px;
+    }
+
+    /* ═══════════════════════════════════
+       RESET & BASE
+    ═══════════════════════════════════ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'DM Sans', 'Helvetica Neue', sans-serif;
+      background: var(--bleu-nuit);
+      color: var(--blanc);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ═══════════════════════════════════
+       SCROLLBAR
+    ═══════════════════════════════════ */
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: var(--bleu-nuit); }
+    ::-webkit-scrollbar-thumb { background: var(--ocre); border-radius: 2px; }
+
+    /* ═══════════════════════════════════
+       TYPOGRAPHY
+    ═══════════════════════════════════ */
+    .font-display { font-family: 'Playfair Display', Georgia, serif; }
+
+    h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; line-height: 1.15; }
+
+    .eyebrow {
+      font-size: .62rem;
+      font-weight: 500;
+      letter-spacing: .38em;
+      text-transform: uppercase;
+      color: var(--ocre);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 400;
+      margin-bottom: 20px;
+    }
+
+    /* ═══════════════════════════════════
+       LAYOUT
+    ═══════════════════════════════════ */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    section {
+      padding: 96px 0;
+    }
+
+    /* ═══════════════════════════════════
+       GRAIN OVERLAY (texture désertique)
+    ═══════════════════════════════════ */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
+      opacity: .025;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    /* ═══════════════════════════════════
+       NAVIGATION
+    ═══════════════════════════════════ */
+    #navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: var(--nav-h);
+      z-index: 1000;
+      transition: background .4s ease, box-shadow .4s ease;
+    }
+
+    #navbar.scrolled {
+      background: rgba(15,35,64,.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 1px 0 rgba(212,132,58,.25);
+    }
+
+    .nav-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 28px;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* Logo nav */
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .nav-logo-text {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      font-weight: 500;
+      letter-spacing: .04em;
+      color: var(--blanc);
+    }
+
+    .nav-logo-sub {
+      font-size: .6rem;
+      font-weight: 300;
+      letter-spacing: .2em;
+      color: var(--ocre-clair);
+      text-transform: uppercase;
+      display: block;
+      margin-top: -2px;
+    }
+
+    /* Nav links */
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: .82rem;
+      font-weight: 300;
+      letter-spacing: .1em;
+      color: rgba(248,246,242,.7);
+      transition: color .25s;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -3px; left: 0;
+      width: 0; height: 1px;
+      background: var(--ocre);
+      transition: width .3s ease;
+    }
+
+    .nav-links a:hover { color: var(--blanc); }
+    .nav-links a:hover::after { width: 100%; }
+
+    .nav-cta {
+      background: var(--ocre);
+      color: var(--bleu-nuit) !important;
+      padding: 9px 22px;
+      border-radius: 3px;
+      font-weight: 500 !important;
+      font-size: .8rem !important;
+      letter-spacing: .08em !important;
+      transition: background .25s, transform .2s !important;
+    }
+
+    .nav-cta::after { display: none !important; }
+    .nav-cta:hover { background: var(--ocre-clair) !important; transform: translateY(-1px) !important; }
+
+    /* Burger menu */
+    .burger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+      background: none;
+      border: none;
+    }
+
+    .burger span {
+      display: block;
+      width: 24px; height: 1.5px;
+      background: var(--blanc);
+      transition: all .3s;
+    }
+
+    /* Mobile nav */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15,35,64,.98);
+      backdrop-filter: blur(16px);
+      z-index: 999;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    .mobile-nav.open { display: flex; }
+
+    .mobile-nav a {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 400;
+      color: var(--blanc);
+      transition: color .2s;
+    }
+
+    .mobile-nav a:hover { color: var(--ocre-clair); }
+
+    .mobile-close {
+      position: absolute;
+      top: 24px; right: 28px;
+      font-size: 1.6rem;
+      background: none; border: none;
+      color: var(--blanc); cursor: pointer;
+    }
+
+    /* ═══════════════════════════════════
+       HERO
+    ═══════════════════════════════════ */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding-top: var(--nav-h);
+    }
+
+    /* Fond géométrique animé */
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 70% 40%, rgba(42,111,171,.18) 0%, transparent 65%),
+        radial-gradient(ellipse 50% 50% at 20% 80%, rgba(212,132,58,.12) 0%, transparent 60%),
+        linear-gradient(165deg, #0F2340 0%, #0a1a30 50%, #0e1e35 100%);
+    }
+
+    /* Motif de points sahéliens */
+    .hero-dots {
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle, rgba(201,169,110,.14) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+
+    /* Ligne décorative diagonale */
+    .hero-line {
+      position: absolute;
+      top: 0; right: 18%;
+      width: 1px;
+      height: 100%;
+      background: linear-gradient(to bottom, transparent, rgba(212,132,58,.3) 30%, rgba(212,132,58,.3) 70%, transparent);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 760px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: .65rem;
+      font-weight: 300;
+      letter-spacing: .42em;
+      text-transform: uppercase;
+      color: var(--ocre-clair);
+      margin-bottom: 28px;
+      opacity: 0;
+    }
+
+    .hero-eyebrow::before {
+      content: '';
+      width: 36px; height: 1px;
+      background: var(--ocre);
+    }
+
+    .hero-title {
+      font-size: clamp(2.8rem, 7vw, 5.2rem);
+      font-weight: 400;
+      line-height: 1.08;
+      margin-bottom: 24px;
+      opacity: 0;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--ocre-clair);
+    }
+
+    .hero-subtitle {
+      font-size: clamp(.95rem, 2vw, 1.15rem);
+      font-weight: 300;
+      line-height: 1.75;
+      color: rgba(248,246,242,.72);
+      max-width: 560px;
+      margin-bottom: 44px;
+      opacity: 0;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      opacity: 0;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--ocre);
+      color: var(--bleu-nuit);
+      font-size: .88rem;
+      font-weight: 500;
+      letter-spacing: .06em;
+      padding: 14px 30px;
+      border-radius: 3px;
+      transition: background .25s, transform .2s, box-shadow .25s;
+    }
+
+    .btn-primary:hover {
+      background: var(--ocre-clair);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(212,132,58,.35);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid rgba(248,246,242,.28);
+      color: var(--blanc);
+      font-size: .88rem;
+      font-weight: 300;
+      letter-spacing: .06em;
+      padding: 14px 30px;
+      border-radius: 3px;
+      transition: border-color .25s, background .25s;
+    }
+
+    .btn-secondary:hover {
+      border-color: rgba(248,246,242,.6);
+      background: rgba(248,246,242,.06);
+    }
+
+    /* Scroll indicator */
+    .scroll-hint {
+      position: absolute;
+      bottom: 36px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      opacity: 0;
+    }
+
+    .scroll-hint span {
+      font-size: .6rem;
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      color: rgba(248,246,242,.35);
+    }
+
+    .scroll-mouse {
+      width: 22px; height: 34px;
+      border: 1.5px solid rgba(248,246,242,.3);
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      padding-top: 6px;
+    }
+
+    .scroll-dot {
+      width: 3px; height: 6px;
+      background: var(--ocre-clair);
+      border-radius: 2px;
+      animation: scrollDown 2s ease-in-out infinite;
+    }
+
+    @keyframes scrollDown {
+      0% { opacity: 1; transform: translateY(0); }
+      70% { opacity: 0; transform: translateY(10px); }
+      100% { opacity: 0; transform: translateY(0); }
+    }
+
+    /* Stats hero */
+    .hero-stats {
+      position: absolute;
+      right: 0; top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      opacity: 0;
+    }
+
+    .hero-stat {
+      background: rgba(27,63,107,.6);
+      backdrop-filter: blur(8px);
+      border-left: 2px solid var(--ocre);
+      padding: 16px 24px;
+      min-width: 160px;
+    }
+
+    .hero-stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 400;
+      color: var(--ocre-clair);
+      line-height: 1;
+    }
+
+    .hero-stat-label {
+      font-size: .72rem;
+      font-weight: 300;
+      letter-spacing: .08em;
+      color: rgba(248,246,242,.6);
+      margin-top: 4px;
+    }
+
+    /* ═══════════════════════════════════
+       SECTION LOGOS / PARTENAIRES
+    ═══════════════════════════════════ */
+    .partners-bar {
+      background: rgba(27,63,107,.4);
+      border-top: 1px solid rgba(42,111,171,.2);
+      border-bottom: 1px solid rgba(42,111,171,.2);
+      padding: 24px 0;
+    }
+
+    .partners-inner {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      overflow: hidden;
+    }
+
+    .partners-label {
+      font-size: .62rem;
+      font-weight: 300;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+      color: rgba(248,246,242,.35);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .partners-logos {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .partner-name {
+      font-size: .78rem;
+      font-weight: 300;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: rgba(248,246,242,.4);
+      transition: color .2s;
+    }
+
+    .partner-name:hover { color: rgba(248,246,242,.75); }
+
+    /* ═══════════════════════════════════
+       À PROPOS
+    ═══════════════════════════════════ */
+    #apropos {
+      background: var(--blanc);
+      color: var(--texte);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #apropos::before {
+      content: '';
+      position: absolute;
+      top: -120px; left: -120px;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(42,111,171,.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    #apropos::after {
+      content: '';
+      position: absolute;
+      bottom: -80px; right: -80px;
+      width: 300px; height: 300px;
+      background: radial-gradient(circle, rgba(212,132,58,.1) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .apropos-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      align-items: center;
+    }
+
+    .apropos-visual {
+      position: relative;
+    }
+
+    /* Logo grand format */
+    .apropos-logo-wrap {
+      background: linear-gradient(135deg, var(--bleu-deep), var(--bleu-nuit));
+      border-radius: 16px;
+      padding: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 1;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .apropos-logo-wrap::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        45deg, transparent, transparent 28px,
+        rgba(201,169,110,.04) 28px, rgba(201,169,110,.04) 29px
+      );
+    }
+
+    .apropos-badge {
+      position: absolute;
+      bottom: -16px; right: 24px;
+      background: var(--ocre);
+      color: var(--bleu-nuit);
+      padding: 12px 20px;
+      border-radius: 4px;
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .apropos-text .eyebrow { color: var(--bleu-ciel); }
+    .apropos-text .section-title { color: var(--bleu-nuit); }
+
+    .apropos-text p {
+      font-size: .96rem;
+      font-weight: 300;
+      line-height: 1.82;
+      color: #4a5568;
+      margin-bottom: 18px;
+    }
+
+    /* Citation présidente */
+    .quote-block {
+      border-left: 3px solid var(--ocre);
+      padding: 20px 24px;
+      margin: 32px 0;
+      background: rgba(212,132,58,.06);
+      border-radius: 0 8px 8px 0;
+    }
+
+    .quote-text {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      font-style: italic;
+      line-height: 1.7;
+      color: var(--bleu-deep) !important;
+      margin-bottom: 12px !important;
+    }
+
+    .quote-author {
+      font-size: .78rem;
+      font-weight: 500;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--ocre) !important;
+      margin-bottom: 0 !important;
+    }
+
+    /* Valeurs */
+    .valeurs-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 32px;
+    }
+
+    .valeur-item {
+      text-align: center;
+      padding: 20px 12px;
+      border: 1px solid var(--gris);
+      border-radius: 8px;
+      transition: border-color .25s, box-shadow .25s;
+    }
+
+    .valeur-item:hover {
+      border-color: var(--bleu-pale);
+      box-shadow: 0 4px 20px rgba(42,111,171,.1);
+    }
+
+    .valeur-icon {
+      font-size: 1.6rem;
+      margin-bottom: 8px;
+    }
+
+    .valeur-name {
+      font-size: .75rem;
+      font-weight: 500;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--bleu-deep);
+    }
+
+    /* ═══════════════════════════════════
+       MISSIONS
+    ═══════════════════════════════════ */
+    #missions {
+      background: linear-gradient(170deg, #0e1e35 0%, #0F2340 50%, #0d1c32 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #missions::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(212,132,58,.4), transparent);
+    }
+
+    .missions-header {
+      text-align: center;
+      margin-bottom: 64px;
+    }
+
+    .missions-header .section-title { color: var(--blanc); }
+
+    .missions-header p {
+      font-size: 1rem;
+      font-weight: 300;
+      color: rgba(248,246,242,.6);
+      max-width: 580px;
+      margin: 0 auto;
+      line-height: 1.75;
+    }
+
+    .missions-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .mission-card {
+      background: rgba(27,63,107,.25);
+      border: 1px solid rgba(42,111,171,.2);
+      border-radius: 12px;
+      padding: 32px;
+      position: relative;
+      overflow: hidden;
+      transition: background .3s, border-color .3s, transform .3s;
+    }
+
+    .mission-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--ocre), var(--ocre-clair));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .4s ease;
+    }
+
+    .mission-card:hover {
+      background: rgba(42,111,171,.22);
+      border-color: rgba(42,111,171,.45);
+      transform: translateY(-4px);
+    }
+
+    .mission-card:hover::before { transform: scaleX(1); }
+
+    .mission-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      font-weight: 400;
+      color: rgba(212,132,58,.18);
+      line-height: 1;
+      margin-bottom: 16px;
+      user-select: none;
+    }
+
+    .mission-icon-wrap {
+      width: 48px; height: 48px;
+      background: rgba(212,132,58,.12);
+      border: 1px solid rgba(212,132,58,.3);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      margin-bottom: 18px;
+    }
+
+    .mission-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--blanc);
+      margin-bottom: 12px;
+    }
+
+    .mission-desc {
+      font-size: .86rem;
+      font-weight: 300;
+      line-height: 1.75;
+      color: rgba(248,246,242,.62);
+    }
+
+    .mission-tag {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: .62rem;
+      font-weight: 500;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--ocre-clair);
+      padding: 4px 10px;
+      border: 1px solid rgba(237,185,106,.25);
+      border-radius: 20px;
+    }
+
+    /* ═══════════════════════════════════
+       IMPACT LOCAL
+    ═══════════════════════════════════ */
+    #impact {
+      background: var(--blanc);
+      color: var(--texte);
+      position: relative;
+    }
+
+    .impact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 72px;
+      align-items: start;
+    }
+
+    .impact-text .eyebrow { color: var(--bleu-ciel); }
+    .impact-text .section-title { color: var(--bleu-nuit); }
+    .impact-text p { font-size: .96rem; font-weight: 300; line-height: 1.82; color: #4a5568; margin-bottom: 16px; }
+
+    .impact-numbers {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 32px;
+    }
+
+    .impact-num-card {
+      padding: 24px;
+      background: linear-gradient(135deg, var(--bleu-deep), var(--bleu-nuit));
+      border-radius: 10px;
+      color: var(--blanc);
+    }
+
+    .impact-num-card.ocre-card {
+      background: linear-gradient(135deg, #b5682a, var(--ocre));
+    }
+
+    .impact-num-card.vert-card {
+      background: linear-gradient(135deg, #1f5c38, var(--vert));
+    }
+
+    .impact-count {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      font-weight: 400;
+      color: var(--ocre-clair);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .ocre-card .impact-count,
+    .vert-card .impact-count { color: rgba(255,255,255,.95); }
+
+    .impact-count-label {
+      font-size: .76rem;
+      font-weight: 300;
+      letter-spacing: .08em;
+      color: rgba(255,255,255,.7);
+    }
+
+    /* Carte géographique stylisée */
+    .map-visual {
+      position: relative;
+    }
+
+    .map-card {
+      background: linear-gradient(135deg, var(--bleu-deep), var(--bleu-nuit));
+      border-radius: 16px;
+      padding: 40px;
+      position: relative;
+      overflow: hidden;
+      min-height: 420px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .map-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        0deg, transparent, transparent 30px,
+        rgba(42,111,171,.08) 30px, rgba(42,111,171,.08) 31px
+      ),
+      repeating-linear-gradient(
+        90deg, transparent, transparent 30px,
+        rgba(42,111,171,.08) 30px, rgba(42,111,171,.08) 31px
+      );
+    }
+
+    /* SVG carte Mali stylisée */
+    .map-svg-container {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: .25;
+    }
+
+    /* Marqueur Goundam */
+    .goundam-marker {
+      position: absolute;
+      top: 32%; left: 48%;
+      z-index: 2;
+    }
+
+    .marker-dot {
+      width: 14px; height: 14px;
+      background: var(--ocre);
+      border-radius: 50%;
+      border: 3px solid rgba(248,246,242,.8);
+      box-shadow: 0 0 0 6px rgba(212,132,58,.25);
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 6px rgba(212,132,58,.25); }
+      50% { box-shadow: 0 0 0 14px rgba(212,132,58,.08); }
+    }
+
+    .marker-label {
+      position: absolute;
+      top: -28px; left: 50%;
+      transform: translateX(-50%);
+      background: var(--ocre);
+      color: var(--bleu-nuit);
+      font-size: .65rem;
+      font-weight: 600;
+      letter-spacing: .1em;
+      white-space: nowrap;
+      padding: 4px 10px;
+      border-radius: 3px;
+    }
+
+    .map-info {
+      position: relative;
+      z-index: 2;
+      background: rgba(15,35,64,.7);
+      backdrop-filter: blur(8px);
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .map-info-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      color: var(--blanc);
+      margin-bottom: 8px;
+    }
+
+    .map-info-detail {
+      font-size: .8rem;
+      font-weight: 300;
+      color: rgba(248,246,242,.6);
+      line-height: 1.6;
+    }
+
+    /* ═══════════════════════════════════
+       TÉMOIGNAGE / CITATION
+    ═══════════════════════════════════ */
+    #temoignage {
+      background: linear-gradient(135deg, var(--bleu-deep) 0%, var(--bleu-nuit) 100%);
+      position: relative;
+      overflow: hidden;
+      padding: 80px 0;
+      text-align: center;
+    }
+
+    #temoignage::before {
+      content: '\201C';
+      position: absolute;
+      top: -20px; left: 50%;
+      transform: translateX(-50%);
+      font-family: 'Playfair Display', serif;
+      font-size: 18rem;
+      color: rgba(212,132,58,.07);
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .temoignage-text {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.3rem, 3vw, 2rem);
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.6;
+      color: var(--blanc);
+      max-width: 780px;
+      margin: 0 auto 32px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .temoignage-author {
+      font-size: .8rem;
+      font-weight: 300;
+      letter-spacing: .25em;
+      text-transform: uppercase;
+      color: var(--ocre-clair);
+    }
+
+    /* ═══════════════════════════════════
+       CONTACT
+    ═══════════════════════════════════ */
+    #contact {
+      background: var(--blanc);
+      color: var(--texte);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 72px;
+      align-items: start;
+    }
+
+    .contact-info .eyebrow { color: var(--bleu-ciel); }
+    .contact-info .section-title { color: var(--bleu-nuit); }
+    .contact-info p { font-size: .96rem; font-weight: 300; line-height: 1.82; color: #4a5568; margin-bottom: 28px; }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 8px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .contact-icon {
+      width: 38px; height: 38px;
+      background: linear-gradient(135deg, var(--bleu-deep), var(--bleu-ciel));
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .95rem;
+      flex-shrink: 0;
+    }
+
+    .contact-item-text {
+      flex: 1;
+    }
+
+    .contact-item-label {
+      font-size: .68rem;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--bleu-ciel);
+      margin-bottom: 3px;
+    }
+
+    .contact-item-val {
+      font-size: .9rem;
+      font-weight: 300;
+      color: var(--texte);
+    }
+
+    /* Formulaire */
+    .contact-form {
+      background: #fff;
+      border: 1px solid var(--gris);
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 8px 40px rgba(27,63,107,.08);
+    }
+
+    .form-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      font-weight: 400;
+      color: var(--bleu-nuit);
+      margin-bottom: 28px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: .72rem;
+      font-weight: 500;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--bleu-deep);
+      margin-bottom: 7px;
+    }
+
+    .form-input, .form-textarea, .form-select {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1.5px solid var(--gris);
+      border-radius: 6px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: .9rem;
+      font-weight: 300;
+      color: var(--texte);
+      background: #fafaf8;
+      transition: border-color .25s, box-shadow .25s;
+      outline: none;
+    }
+
+    .form-input:focus, .form-textarea:focus, .form-select:focus {
+      border-color: var(--bleu-ciel);
+      box-shadow: 0 0 0 3px rgba(42,111,171,.12);
+    }
+
+    .form-textarea {
+      height: 120px;
+      resize: vertical;
+    }
+
+    .form-submit {
+      width: 100%;
+      padding: 14px;
+      background: var(--bleu-deep);
+      color: var(--blanc);
+      border: none;
+      border-radius: 6px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: .88rem;
+      font-weight: 500;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background .25s, transform .2s;
+    }
+
+    .form-submit:hover {
+      background: var(--bleu-ciel);
+      transform: translateY(-1px);
+    }
+
+    /* ═══════════════════════════════════
+       FOOTER
+    ═══════════════════════════════════ */
+    footer {
+      background: var(--bleu-nuit);
+      border-top: 1px solid rgba(42,111,171,.2);
+      padding: 56px 0 32px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+
+    .footer-brand p {
+      font-size: .88rem;
+      font-weight: 300;
+      line-height: 1.75;
+      color: rgba(248,246,242,.5);
+      margin-top: 16px;
+      max-width: 280px;
+    }
+
+    .footer-col-title {
+      font-size: .7rem;
+      font-weight: 600;
+      letter-spacing: .25em;
+      text-transform: uppercase;
+      color: var(--ocre-clair);
+      margin-bottom: 18px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      font-size: .86rem;
+      font-weight: 300;
+      color: rgba(248,246,242,.5);
+      transition: color .2s;
+    }
+
+    .footer-links a:hover { color: var(--blanc); }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(248,246,242,.08);
+      padding-top: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-copy {
+      font-size: .75rem;
+      font-weight: 300;
+      letter-spacing: .06em;
+      color: rgba(248,246,242,.3);
+    }
+
+    .footer-legal {
+      display: flex;
+      gap: 24px;
+    }
+
+    .footer-legal a {
+      font-size: .72rem;
+      color: rgba(248,246,242,.3);
+      transition: color .2s;
+    }
+
+    .footer-legal a:hover { color: rgba(248,246,242,.7); }
+
+    /* Social icons */
+    .social-links {
+      display: flex;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .social-link {
+      width: 36px; height: 36px;
+      border: 1px solid rgba(248,246,242,.18);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .9rem;
+      transition: border-color .25s, background .25s;
+    }
+
+    .social-link:hover {
+      border-color: var(--ocre);
+      background: rgba(212,132,58,.1);
+    }
+
+    /* ═══════════════════════════════════
+       PROGRESS BAR
+    ═══════════════════════════════════ */
+    #progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 2.5px;
+      background: linear-gradient(90deg, var(--ocre), var(--ocre-clair));
+      width: 0%;
+      z-index: 1001;
+      transition: width .1s;
+    }
+
+    /* ═══════════════════════════════════
+       BACK TO TOP
+    ═══════════════════════════════════ */
+    #back-top {
+      position: fixed;
+      bottom: 28px; right: 28px;
+      width: 44px; height: 44px;
+      background: var(--ocre);
+      color: var(--bleu-nuit);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity .3s, transform .3s, background .25s;
+      border: none;
+      z-index: 998;
+    }
+
+    #back-top.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    #back-top:hover { background: var(--ocre-clair); }
+
+    /* ═══════════════════════════════════
+       ANIMATIONS INITIALES
+    ═══════════════════════════════════ */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+    }
+
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-40px);
+    }
+
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(40px);
+    }
+
+    /* ═══════════════════════════════════
+       RESPONSIVE
+    ═══════════════════════════════════ */
+    @media (max-width: 900px) {
+      .apropos-grid,
+      .impact-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .hero-stats { display: none; }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .nav-links { display: none; }
+      .burger { display: flex; }
+
+      .form-row { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 600px) {
+      section { padding: 64px 0; }
+      .valeurs-grid { grid-template-columns: 1fr 1fr; }
+      .impact-numbers { grid-template-columns: 1fr; }
+    }
+
+    /* ═══════════════════════════════════
+       ACCESSIBILITÉ
+    ═══════════════════════════════════ */
+    :focus-visible {
+      outline: 2px solid var(--ocre);
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute; width: 1px; height: 1px;
+      padding: 0; margin: -1px; overflow: hidden;
+      clip: rect(0,0,0,0); border: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BARRE DE PROGRESSION -->
+  <div id="progress-bar" role="progressbar" aria-label="Progression de lecture"></div>
+
+  <!-- ══════════════════════════════
+       NAVIGATION
+  ══════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Navigation principale">
+    <div class="nav-inner">
+
+      <!-- Logo -->
+      <a href="#hero" class="nav-logo" aria-label="TAHANINT — Retour à l'accueil">
+        <!-- Icône SVG miniature -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="-42,-42,84,84" width="36" height="36" aria-hidden="true">
+          <circle cx="0" cy="0" r="38" fill="rgba(42,111,171,0.2)"/>
+          <ellipse cx="-13" cy="-14" rx="13" ry="17" fill="#D4843A" opacity=".92" transform="rotate(-20,-13,-14)"/>
+          <circle cx="-17" cy="-28" r="5.5" fill="#D4843A" opacity=".92"/>
+          <ellipse cx="13" cy="-14" rx="13" ry="17" fill="#2A6FAB" opacity=".9" transform="rotate(20,13,-14)"/>
+          <circle cx="17" cy="-28" r="5.5" fill="#2A6FAB" opacity=".9"/>
+          <ellipse cx="13" cy="14" rx="11" ry="15" fill="#2E7D4F" opacity=".9" transform="rotate(-15,13,14)"/>
+          <circle cx="18" cy="26" r="5" fill="#2E7D4F" opacity=".9"/>
+          <ellipse cx="-13" cy="14" rx="11" ry="15" fill="#6DBF82" opacity=".88" transform="rotate(15,-13,14)"/>
+          <circle cx="-18" cy="26" r="5" fill="#6DBF82" opacity=".88"/>
+          <ellipse cx="0" cy="-1" rx="9" ry="11" fill="#EDB96A" opacity=".85"/>
+          <circle cx="0" cy="-1" r="3.5" fill="#F8F6F2" opacity=".9"/>
+          <circle cx="0" cy="0" r="40" fill="none" stroke="#2A6FAB" stroke-width="2" opacity=".55"/>
+        </svg>
+        <div>
+          <span class="nav-logo-text">TAHANINT</span>
+          <span class="nav-logo-sub">Goundam · Mali</span>
+        </div>
+      </a>
+
+      <!-- Liens desktop -->
+      <ul class="nav-links">
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#missions">Nos missions</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#contact" class="nav-cta">Nous contacter</a></li>
+      </ul>
+
+      <!-- Burger mobile -->
+      <button class="burger" id="burger-btn" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Navigation mobile -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Menu mobile" aria-hidden="true">
+    <button class="mobile-close" id="mobile-close" aria-label="Fermer le menu">✕</button>
+    <a href="#apropos" class="mobile-link">À propos</a>
+    <a href="#missions" class="mobile-link">Nos missions</a>
+    <a href="#impact" class="mobile-link">Impact local</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </nav>
+
+  <!-- ══════════════════════════════
+       HERO
+  ══════════════════════════════ -->
+  <section id="hero" aria-labelledby="hero-title">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-dots" aria-hidden="true"></div>
+    <div class="hero-line" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="hero-content">
+
+        <p class="hero-eyebrow" id="hero-eyebrow">
+          Bienveillance · Tendresse · En Tamasheq
+        </p>
+
+        <h1 class="hero-title font-display" id="hero-title">
+          Là où la <em>bienveillance</em><br>
+          devient action
+        </h1>
+
+        <p class="hero-subtitle">
+          L'association <strong>TAHANINT</strong> — dont le nom évoque la tendresse et la bienveillance en langue Tamasheq — œuvre depuis Goundam pour le développement durable, la cohésion sociale et l'autonomisation des communautés de la région de Tombouctou.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#missions" class="btn-primary">
+            Découvrir nos missions
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="#contact" class="btn-secondary">
+            Nous rejoindre
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats flottantes -->
+    <div class="hero-stats" id="hero-stats" aria-label="Chiffres clés">
+      <div class="hero-stat">
+        <div class="hero-stat-num">7</div>
+        <div class="hero-stat-label">Domaines d'action</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">+</div>
+        <div class="hero-stat-label">Communes couvertes</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">∞</div>
+        <div class="hero-stat-label">Bienveillance</div>
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint" id="scroll-hint" aria-hidden="true">
+      <div class="scroll-mouse">
+        <div class="scroll-dot"></div>
+      </div>
+      <span>Défiler</span>
+    </div>
+  </section>
+
+  <!-- Barre partenaires institutionnels -->
+  <div class="partners-bar" role="complementary" aria-label="Partenaires institutionnels">
+    <div class="container">
+      <div class="partners-inner">
+        <span class="partners-label">Partenaires</span>
+        <div class="partners-logos">
+          <span class="partner-name">Commune de Goundam</span>
+          <span class="partner-name">Région Tombouctou</span>
+          <span class="partner-name">République du Mali</span>
+          <span class="partner-name">Société Civile</span>
+          <span class="partner-name">ONU — SDGs</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       À PROPOS
+  ══════════════════════════════ -->
+  <section id="apropos" aria-labelledby="apropos-title">
+    <div class="container">
+      <div class="apropos-grid">
+
+        <!-- Visuel -->
+        <div class="apropos-visual reveal-left">
+          <div class="apropos-logo-wrap">
+            <!-- Logo SVG grand format -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="-70,-70,140,140" width="220" height="220" aria-label="Logo Association TAHANINT" role="img">
+              <title>Logo Association TAHANINT</title>
+              <circle cx="0" cy="0" r="62" fill="rgba(42,111,171,0.15)"/>
+              <ellipse cx="-20" cy="-22" rx="22" ry="28" fill="#D4843A" opacity=".92" transform="rotate(-20,-20,-22)"/>
+              <circle cx="-26" cy="-44" r="9" fill="#D4843A" opacity=".92"/>
+              <ellipse cx="20" cy="-22" rx="22" ry="28" fill="#2A6FAB" opacity=".9" transform="rotate(20,20,-22)"/>
+              <circle cx="27" cy="-44" r="9" fill="#2A6FAB" opacity=".9"/>
+              <ellipse cx="20" cy="22" rx="18" ry="24" fill="#2E7D4F" opacity=".9" transform="rotate(-15,20,22)"/>
+              <circle cx="28" cy="42" r="8" fill="#2E7D4F" opacity=".9"/>
+              <ellipse cx="-20" cy="22" rx="18" ry="24" fill="#6DBF82" opacity=".88" transform="rotate(15,-20,22)"/>
+              <circle cx="-28" cy="42" r="8" fill="#6DBF82" opacity=".88"/>
+              <ellipse cx="0" cy="-2" rx="15" ry="18" fill="#EDB96A" opacity=".85"/>
+              <circle cx="0" cy="-2" r="6" fill="#F8F6F2" opacity=".9"/>
+              <circle cx="0" cy="0" r="64" fill="none" stroke="#2A6FAB" stroke-width="3" opacity=".65"/>
+              <circle cx="0" cy="0" r="55" fill="none" stroke="#2A6FAB" stroke-width="1" opacity=".25" stroke-dasharray="6,9"/>
+            </svg>
+          </div>
+          <div class="apropos-badge">Fondée à Goundam</div>
+        </div>
+
+        <!-- Texte -->
+        <div class="apropos-text reveal-right">
+          <span class="eyebrow">À propos</span>
+          <h2 class="section-title" id="apropos-title">
+            Une association née<br>de la bienveillance
+          </h2>
+
+          <p>
+            <strong>TAHANINT</strong> est bien plus qu'un nom : c'est un programme. En langue Tamasheq — parlée par les communautés Touareg du Sahara malien — <em>tahanint</em> désigne la bienveillance, la tendresse, ce soin profond que l'on porte à autrui. C'est cet esprit qui guide chacune de nos actions sur le terrain.
+          </p>
+
+          <p>
+            Basée à Haribanda, dans la commune urbaine de Goundam, au cœur de la région de Tombouctou, l'association intervient là où les besoins sont les plus criants : auprès des femmes, des jeunes, des familles agricoles et des communautés fragilisées par les crises climatiques et sécuritaires.
+          </p>
+
+          <div class="quote-block" role="blockquote">
+            <p class="quote-text">
+              "Notre ambition est simple : que chaque habitant de notre région ait accès aux opportunités qui lui permettront de bâtir sa propre dignité. La bienveillance n'est pas un idéal abstrait — c'est le moteur de chacun de nos projets."
+            </p>
+            <p class="quote-author">— Mme Fatimata Wallet Mohamed Ali, Présidente</p>
+          </div>
+
+          <div class="valeurs-grid" role="list" aria-label="Nos valeurs">
+            <div class="valeur-item" role="listitem">
+              <div class="valeur-icon" aria-hidden="true">🌱</div>
+              <div class="valeur-name">Dignité</div>
+            </div>
+            <div class="valeur-item" role="listitem">
+              <div class="valeur-icon" aria-hidden="true">🤝</div>
+              <div class="valeur-name">Solidarité</div>
+            </div>
+            <div class="valeur-item" role="listitem">
+              <div class="valeur-icon" aria-hidden="true">⚖️</div>
+              <div class="valeur-name">Équité</div>
+            </div>
+            <div class="valeur-item" role="listitem">
+              <div class="valeur-icon" aria-hidden="true">🕊️</div>
+              <div class="valeur-name">Paix</div>
+            </div>
+            <div class="valeur-item" role="listitem">
+              <div class="valeur-icon" aria-hidden="true">💡</div>
+              <div class="valeur-name">Innovation</div>
+            </div>
+            <div class="valeur-item" role="listitem">
+              <div class="valeur-icon" aria-hidden="true">🌍</div>
+              <div class="valeur-name">Durabilité</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       MISSIONS
+  ══════════════════════════════ -->
+  <section id="missions" aria-labelledby="missions-title">
+    <div class="container">
+
+      <header class="missions-header reveal">
+        <span class="eyebrow">Nos missions</span>
+        <h2 class="section-title" id="missions-title">
+          Sept piliers pour un Sahel<br>qui s'épanouit
+        </h2>
+        <p>
+          Inscrites dans notre récépissé officiel, ces missions définissent l'engagement de TAHANINT envers les populations de Goundam et de la région de Tombouctou.
+        </p>
+      </header>
+
+      <div class="missions-grid" role="list">
+
+        <!-- M1 -->
+        <article class="mission-card reveal" role="listitem" style="--i:0">
+          <div class="mission-num" aria-hidden="true">01</div>
+          <div class="mission-icon-wrap" aria-hidden="true">🏘️</div>
+          <h3 class="mission-title">Développement Communautaire</h3>
+          <p class="mission-desc">
+            Nous accompagnons les villages et quartiers dans la conception et la mise en œuvre de projets collectifs : infrastructures locales, eau potable, accès aux services de base. Parce que le développement véritable part des communautés elles-mêmes.
+          </p>
+          <span class="mission-tag">Communautés · Villages</span>
+        </article>
+
+        <!-- M2 -->
+        <article class="mission-card reveal" role="listitem" style="--i:1">
+          <div class="mission-num" aria-hidden="true">02</div>
+          <div class="mission-icon-wrap" aria-hidden="true">📚</div>
+          <h3 class="mission-title">Éducation & Immersion</h3>
+          <p class="mission-desc">
+            L'éducation est le levier le plus puissant contre la pauvreté. TAHANINT soutient la scolarisation, l'alphabétisation des adultes, la formation professionnelle et les programmes d'immersion culturelle qui valorisent les savoirs locaux.
+          </p>
+          <span class="mission-tag">Écoles · Formation · Jeunes</span>
+        </article>
+
+        <!-- M3 -->
+        <article class="mission-card reveal" role="listitem" style="--i:2">
+          <div class="mission-num" aria-hidden="true">03</div>
+          <div class="mission-icon-wrap" aria-hidden="true">🏥</div>
+          <h3 class="mission-title">Santé & Action Humanitaire</h3>
+          <p class="mission-desc">
+            Accès aux soins de santé primaires, prévention, nutrition, santé maternelle et infantile : nous intervenons en première ligne dans les zones sous-desservies. En situation de crise, TAHANINT mobilise une réponse humanitaire rapide et coordonnée.
+          </p>
+          <span class="mission-tag">Santé · Urgences · Nutrition</span>
+        </article>
+
+        <!-- M4 -->
+        <article class="mission-card reveal" role="listitem" style="--i:3">
+          <div class="mission-num" aria-hidden="true">04</div>
+          <div class="mission-icon-wrap" aria-hidden="true">🌿</div>
+          <h3 class="mission-title">Environnement & Climat</h3>
+          <p class="mission-desc">
+            Face à l'avancée du désert, la déforestation et les perturbations climatiques, nous œuvrons pour la reforestation, la gestion durable des terres et la sensibilisation éco-citoyenne. Le Sahel peut revivre — si nous agissons ensemble.
+          </p>
+          <span class="mission-tag">Reforestation · Écologie</span>
+        </article>
+
+        <!-- M5 -->
+        <article class="mission-card reveal" role="listitem" style="--i:4">
+          <div class="mission-num" aria-hidden="true">05</div>
+          <div class="mission-icon-wrap" aria-hidden="true">👩‍💼</div>
+          <h3 class="mission-title">Autonomisation Femmes & Jeunes</h3>
+          <p class="mission-desc">
+            Les femmes et les jeunes sont les architectes d'un avenir meilleur. TAHANINT soutient leur leadership, leur entrepreneuriat, leur accès au microcrédit et à la formation, pour qu'ils deviennent pleinement acteurs du développement.
+          </p>
+          <span class="mission-tag">Genre · Jeunesse · Leadership</span>
+        </article>
+
+        <!-- M6 -->
+        <article class="mission-card reveal" role="listitem" style="--i:5">
+          <div class="mission-num" aria-hidden="true">06</div>
+          <div class="mission-icon-wrap" aria-hidden="true">🕊️</div>
+          <h3 class="mission-title">Paix & Cohésion Sociale</h3>
+          <p class="mission-desc">
+            Dans une région marquée par des tensions intercommunautaires, TAHANINT facilite le dialogue, la médiation et la réconciliation. La paix durable se construit par la confiance — et la confiance, par la bienveillance quotidienne.
+          </p>
+          <span class="mission-tag">Dialogue · Réconciliation</span>
+        </article>
+
+        <!-- M7 -->
+        <article class="mission-card reveal" role="listitem" style="--i:6">
+          <div class="mission-num" aria-hidden="true">07</div>
+          <div class="mission-icon-wrap" aria-hidden="true">🌾</div>
+          <h3 class="mission-title">Agriculture Durable</h3>
+          <p class="mission-desc">
+            Sécurité alimentaire, techniques agro-écologiques adaptées au Sahel, gestion de l'eau et diversification des cultures : nous accompagnons les agriculteurs et éleveurs vers une autonomie alimentaire résiliente face aux aléas du climat.
+          </p>
+          <span class="mission-tag">Agroécologie · Sécurité alim.</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       CITATION
+  ══════════════════════════════ -->
+  <div id="temoignage" role="complementary" aria-labelledby="temoignage-text">
+    <div class="container">
+      <p class="temoignage-text" id="temoignage-text">
+        "Tahanint, c'est rappeler que même dans le désert le plus aride, une graine peut germer, pourvu qu'on lui offre de l'eau, de la lumière — et de la bienveillance."
+      </p>
+      <p class="temoignage-author">Mme Fatimata Wallet Mohamed Ali · Présidente, Association TAHANINT</p>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       IMPACT LOCAL
+  ══════════════════════════════ -->
+  <section id="impact" aria-labelledby="impact-title">
+    <div class="container">
+      <div class="impact-grid">
+
+        <div class="impact-text reveal-left">
+          <span class="eyebrow">Impact local</span>
+          <h2 class="section-title" id="impact-title">
+            Goundam au cœur<br>de notre action
+          </h2>
+
+          <p>
+            La ville de Goundam, chef-lieu de cercle dans la Région de Tombouctou, est au cœur de notre périmètre d'action. Carrefour historique du commerce transsaharien, ce territoire porte en lui la mémoire d'une civilisation brillante et la promesse d'un futur à construire ensemble.
+          </p>
+
+          <p>
+            La Région de Tombouctou fait face à des défis structurels immenses : enclavement géographique, vulnérabilité climatique, fragilités sécuritaires. C'est précisément là où TAHANINT ancre son action — au plus proche des populations qui en ont le plus besoin.
+          </p>
+
+          <p>
+            Notre approche est participative : nous ne venons pas avec des solutions toutes faites, mais avec l'écoute, la patience et les ressources pour que chaque communauté co-construise son propre chemin vers le développement.
+          </p>
+
+          <div class="impact-numbers" aria-label="Chiffres d'impact">
+            <div class="impact-num-card">
+              <div class="impact-count">7</div>
+              <div class="impact-count-label">Domaines d'intervention</div>
+            </div>
+            <div class="impact-num-card ocre-card">
+              <div class="impact-count" style="color:rgba(255,255,255,.95)">∞</div>
+              <div class="impact-count-label">Bienveillance quotidienne</div>
+            </div>
+            <div class="impact-num-card vert-card">
+              <div class="impact-count" style="color:rgba(255,255,255,.95)">1ère</div>
+              <div class="impact-count-label">Priorité : les femmes</div>
+            </div>
+            <div class="impact-num-card" style="background:linear-gradient(135deg,#1f3a28,var(--vert))">
+              <div class="impact-count">2030</div>
+              <div class="impact-count-label">Vision ODD alignée</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte -->
+        <div class="map-visual reveal-right">
+          <div class="map-card">
+            <!-- Grille de fond -->
+            <div class="map-svg-container" aria-hidden="true">
+              <svg viewBox="0 0 300 360" width="280" xmlns="http://www.w3.org/2000/svg" opacity=".5">
+                <!-- Forme stylisée du Mali -->
+                <path d="M80,20 L220,20 L260,80 L280,160 L260,240 L240,280 L200,340 L160,360 L120,340 L80,300 L40,260 L20,200 L20,120 L40,60 Z"
+                  fill="none" stroke="#2A6FAB" stroke-width="1.5" stroke-linejoin="round"/>
+                <!-- Fleuve Niger stylisé -->
+                <path d="M40,180 Q80,160 120,170 Q160,180 200,160 Q240,140 270,150"
+                  fill="none" stroke="#6DBF82" stroke-width="2" stroke-dasharray="4,6" opacity=".6"/>
+                <!-- Point Tombouctou -->
+                <circle cx="130" cy="120" r="4" fill="#EDB96A" opacity=".8"/>
+                <!-- Point Goundam -->
+                <circle cx="108" cy="138" r="6" fill="#D4843A"/>
+                <circle cx="108" cy="138" r="10" fill="none" stroke="#D4843A" stroke-width="1.5" opacity=".5"/>
+              </svg>
+            </div>
+
+            <!-- Marqueur animé -->
+            <div class="goundam-marker" aria-hidden="true">
+              <div class="marker-label">Goundam</div>
+              <div class="marker-dot"></div>
+            </div>
+
+            <!-- Info overlay -->
+            <div class="map-info">
+              <h3 class="map-info-title">Goundam · Tombouctou · Mali</h3>
+              <p class="map-info-detail">
+                Siège social : Haribanda, Commune urbaine de Goundam<br>
+                Région de Tombouctou · République du Mali<br>
+                Zone d'intervention : Cercle de Goundam et environs
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       CONTACT
+  ══════════════════════════════ -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Infos -->
+        <div class="contact-info reveal-left">
+          <span class="eyebrow">Nous contacter</span>
+          <h2 class="section-title" id="contact-title">
+            Rejoignez le<br>mouvement Tahanint
+          </h2>
+
+          <p>
+            Que vous souhaitiez soutenir nos actions, établir un partenariat institutionnel, faire un don ou simplement échanger sur notre travail — notre porte est ouverte. La bienveillance, ça commence par une conversation.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">📍</div>
+              <div class="contact-item-text">
+                <div class="contact-item-label">Siège social</div>
+                <div class="contact-item-val">Haribanda, Commune urbaine de Goundam<br>Région de Tombouctou, Mali</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">📧</div>
+              <div class="contact-item-text">
+                <div class="contact-item-label">Email</div>
+                <div class="contact-item-val">
+                  <a href="mailto:contact@tahanint.org" style="color:var(--bleu-ciel);transition:color .2s;">contact@tahanint.org</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">📱</div>
+              <div class="contact-item-text">
+                <div class="contact-item-label">Téléphone / WhatsApp</div>
+                <div class="contact-item-val">+223 XX XX XX XX</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">🌐</div>
+              <div class="contact-item-text">
+                <div class="contact-item-label">Réseaux sociaux</div>
+                <div class="contact-item-val">
+                  <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook de TAHANINT">f</a>
+                    <a href="#" class="social-link" aria-label="Twitter de TAHANINT">𝕏</a>
+                    <a href="#" class="social-link" aria-label="LinkedIn de TAHANINT">in</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulaire -->
+        <div class="contact-form reveal-right" role="region" aria-label="Formulaire de contact">
+          <h3 class="form-title">Envoyez-nous un message</h3>
+
+          <form action="#" method="post" novalidate aria-label="Formulaire de contact TAHANINT">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="prenom">Prénom</label>
+                <input class="form-input" type="text" id="prenom" name="prenom"
+                  placeholder="Votre prénom" autocomplete="given-name" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="nom">Nom</label>
+                <input class="form-input" type="text" id="nom" name="nom"
+                  placeholder="Votre nom" autocomplete="family-name" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">Email</label>
+              <input class="form-input" type="email" id="email" name="email"
+                placeholder="votre@email.com" autocomplete="email" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="objet">Objet</label>
+              <select class="form-select" id="objet" name="objet" required>
+                <option value="" disabled selected>Choisissez un objet</option>
+                <option value="partenariat">Partenariat institutionnel</option>
+                <option value="don">Don / Financement</option>
+                <option value="benevole">Bénévolat / Volontariat</option>
+                <option value="presse">Presse / Médias</option>
+                <option value="info">Demande d'information</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">Message</label>
+              <textarea class="form-textarea" id="message" name="message"
+                placeholder="Votre message..." required></textarea>
+            </div>
+
+            <button type="submit" class="form-submit">
+              Envoyer le message ✉
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       FOOTER
+  ══════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Marque -->
+        <div class="footer-brand">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="-42,-42,84,84" width="40" height="40" aria-hidden="true">
+              <circle cx="0" cy="0" r="38" fill="rgba(42,111,171,0.2)"/>
+              <ellipse cx="-13" cy="-14" rx="13" ry="17" fill="#D4843A" opacity=".92" transform="rotate(-20,-13,-14)"/>
+              <circle cx="-17" cy="-28" r="5.5" fill="#D4843A" opacity=".92"/>
+              <ellipse cx="13" cy="-14" rx="13" ry="17" fill="#2A6FAB" opacity=".9" transform="rotate(20,13,-14)"/>
+              <circle cx="17" cy="-28" r="5.5" fill="#2A6FAB" opacity=".9"/>
+              <ellipse cx="13" cy="14" rx="11" ry="15" fill="#2E7D4F" opacity=".9" transform="rotate(-15,13,14)"/>
+              <circle cx="18" cy="26" r="5" fill="#2E7D4F" opacity=".9"/>
+              <ellipse cx="-13" cy="14" rx="11" ry="15" fill="#6DBF82" opacity=".88" transform="rotate(15,-13,14)"/>
+              <circle cx="-18" cy="26" r="5" fill="#6DBF82" opacity=".88"/>
+              <ellipse cx="0" cy="-1" rx="9" ry="11" fill="#EDB96A" opacity=".85"/>
+              <circle cx="0" cy="-1" r="3.5" fill="#F8F6F2" opacity=".9"/>
+              <circle cx="0" cy="0" r="40" fill="none" stroke="#2A6FAB" stroke-width="2" opacity=".55"/>
+            </svg>
+            <div>
+              <div style="font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:500;color:var(--blanc);">TAHANINT</div>
+              <div style="font-size:.6rem;font-weight:300;letter-spacing:.2em;color:var(--ocre-clair);text-transform:uppercase;">Bienveillance · Tendresse</div>
+            </div>
+          </div>
+          <p>
+            Association de développement communautaire basée à Goundam, œuvrant pour la dignité, l'éducation, la santé et la paix dans la Région de Tombouctou, Mali.
+          </p>
+        </div>
+
+        <!-- Navigation -->
+        <div>
+          <p class="footer-col-title">Navigation</p>
+          <ul class="footer-links">
+            <li><a href="#hero">Accueil</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#missions">Nos missions</a></li>
+            <li><a href="#impact">Impact local</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Missions -->
+        <div>
+          <p class="footer-col-title">Domaines d'action</p>
+          <ul class="footer-links">
+            <li><a href="#missions">Développement communautaire</a></li>
+            <li><a href="#missions">Éducation & Immersion</a></li>
+            <li><a href="#missions">Santé & Humanitaire</a></li>
+            <li><a href="#missions">Environnement</a></li>
+            <li><a href="#missions">Autonomisation femmes</a></li>
+            <li><a href="#missions">Paix & Cohésion</a></li>
+            <li><a href="#missions">Agriculture durable</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom -->
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          © 2025 Association TAHANINT — Haribanda, Goundam, Région de Tombouctou, Mali
+        </p>
+        <div class="footer-legal">
+          <a href="#">Mentions légales</a>
+          <a href="#">Récépissé officiel</a>
+          <a href="#">Politique de confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bouton retour en haut -->
+  <button id="back-top" aria-label="Retour en haut de page" title="Retour en haut">↑</button>
+
+  <!-- ══════════════════════════════
+       JAVASCRIPT
+  ══════════════════════════════ -->
+  <script>
+  // Attendre GSAP
+  window.addEventListener('load', function() {
+
+    // ── NAVBAR SCROLL ──
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    // ── PROGRESS BAR ──
+    const progressBar = document.getElementById('progress-bar');
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const pct = (window.scrollY / (h.scrollHeight - h.clientHeight)) * 100;
+      progressBar.style.width = pct + '%';
+    }, { passive: true });
+
+    // ── BACK TO TOP ──
+    const backTop = document.getElementById('back-top');
+    window.addEventListener('scroll', () => {
+      backTop.classList.toggle('visible', window.scrollY > 500);
+    }, { passive: true });
+    backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // ── MOBILE NAV ──
+    const burger = document.getElementById('burger-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    const mobileClose = document.getElementById('mobile-close');
+
+    function openMobile() {
+      mobileNav.classList.add('open');
+      mobileNav.setAttribute('aria-hidden', 'false');
+      burger.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMobile() {
+      mobileNav.classList.remove('open');
+      mobileNav.setAttribute('aria-hidden', 'true');
+      burger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    burger.addEventListener('click', openMobile);
+    mobileClose.addEventListener('click', closeMobile);
+    document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', closeMobile));
+
+    // ── ACTIVE NAV LINKS ──
+    const sections = document.querySelectorAll('section[id], div[id="temoignage"]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          navLinks.forEach(l => l.style.color = '');
+          const active = document.querySelector(`.nav-links a[href="#${e.target.id}"]`);
+          if (active && !active.classList.contains('nav-cta')) {
+            active.style.color = 'var(--ocre-clair)';
+          }
+        }
+      });
+    }, { threshold: 0.4 });
+
+    sections.forEach(s => observer.observe(s));
+
+    // ── GSAP ANIMATIONS ──
+    if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+      gsap.registerPlugin(ScrollTrigger);
+
+      // Hero entrance
+      gsap.to('#hero-eyebrow', { opacity: 1, y: 0, duration: 1, delay: .3, ease: 'power3.out' });
+      gsap.to('.hero-title',   { opacity: 1, y: 0, duration: 1.1, delay: .55, ease: 'power3.out' });
+      gsap.to('.hero-subtitle',{ opacity: 1, y: 0, duration: 1, delay: .8, ease: 'power3.out' });
+      gsap.to('.hero-actions', { opacity: 1, y: 0, duration: .9, delay: 1.05, ease: 'power3.out' });
+      gsap.to('#hero-stats',   { opacity: 1, x: 0, duration: 1, delay: 1.3, ease: 'power3.out' });
+      gsap.to('#scroll-hint',  { opacity: 1, duration: 1, delay: 1.8, ease: 'power2.out' });
+
+      // Reveal générique
+      gsap.utils.toArray('.reveal').forEach((el, i) => {
+        gsap.to(el, {
+          opacity: 1,
+          y: 0,
+          duration: .9,
+          delay: (el.style.getPropertyValue('--i') || 0) * .12,
+          ease: 'power3.out',
+          scrollTrigger: {
+            trigger: el,
+            start: 'top 88%',
+            toggleActions: 'play none none none'
+          }
+        });
+      });
+
+      // Reveal gauche
+      gsap.utils.toArray('.reveal-left').forEach(el => {
+        gsap.to(el, {
+          opacity: 1, x: 0, duration: 1.1,
+          ease: 'power3.out',
+          scrollTrigger: { trigger: el, start: 'top 85%' }
+        });
+      });
+
+      // Reveal droite
+      gsap.utils.toArray('.reveal-right').forEach(el => {
+        gsap.to(el, {
+          opacity: 1, x: 0, duration: 1.1,
+          ease: 'power3.out',
+          scrollTrigger: { trigger: el, start: 'top 85%' }
+        });
+      });
+
+      // Mission cards stagger
+      gsap.utils.toArray('.mission-card').forEach((card, i) => {
+        gsap.fromTo(card,
+          { opacity: 0, y: 40 },
+          {
+            opacity: 1, y: 0,
+            duration: .8,
+            delay: i * .1,
+            ease: 'power3.out',
+            scrollTrigger: { trigger: card, start: 'top 90%' }
+          }
+        );
+      });
+
+      // Citation parallax
+      gsap.to('#temoignage .temoignage-text', {
+        y: -20,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: '#temoignage',
+          start: 'top bottom',
+          end: 'bottom top',
+          scrub: true
+        }
+      });
+
+      // Impact numbers counter animation
+      gsap.utils.toArray('.impact-count').forEach(el => {
+        const target = el.textContent;
+        if (!isNaN(target)) {
+          const num = parseInt(target);
+          gsap.fromTo(el,
+            { textContent: 0 },
+            {
+              textContent: num,
+              duration: 2,
+              ease: 'power2.out',
+              snap: { textContent: 1 },
+              scrollTrigger: { trigger: el, start: 'top 85%', once: true }
+            }
+          );
+        }
+      });
+
+    } else {
+      // Fallback sans GSAP : révéler tout
+      document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .hero-title, .hero-subtitle, .hero-actions, #hero-eyebrow, #hero-stats, #scroll-hint')
+        .forEach(el => {
+          el.style.opacity = '1';
+          el.style.transform = 'none';
+        });
+    }
+
+    // ── FORMULAIRE ──
+    const form = document.querySelector('form');
+    if (form) {
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const btn = form.querySelector('.form-submit');
+        btn.textContent = '✓ Message envoyé ! Merci.';
+        btn.style.background = 'var(--vert)';
+        btn.disabled = true;
+        setTimeout(() => {
+          btn.textContent = 'Envoyer le message ✉';
+          btn.style.background = '';
+          btn.disabled = false;
+          form.reset();
+        }, 4000);
+      });
+    }
+
+  });
+  </script>
+
+</body>
+</html>
